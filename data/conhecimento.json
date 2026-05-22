@@ -1,0 +1,145 @@
+{
+  "intencoes": [
+    {
+      "tag": "saudacao",
+      "padroes": [
+        "oi",
+        "ola",
+        "bom dia",
+        "boa tarde",
+        "boa noite",
+        "hey"
+      ],
+      "respostas": [
+        "Ola! Bem-vindo ao chatbot da UNIGRAN! Como posso te ajudar?",
+        "Oi! Sou o assistente virtual da UNIGRAN. Em que posso ajudar?"
+      ]
+    },
+    {
+      "tag": "sobre_unigran",
+      "padroes": [
+        "o que e a unigran",
+        "me fale sobre a unigran",
+        "historia da unigran",
+        "quando foi fundada",
+        "onde fica a unigran"
+      ],
+      "respostas": [
+        "A UNIGRAN e uma instituicao de ensino superior localizada em Dourados, Mato Grosso do Sul. Foi fundada em 1972 e oferece cursos presenciais e a distancia."
+      ]
+    },
+    {
+      "tag": "cursos",
+      "padroes": [
+        "quais cursos",
+        "cursos disponiveis",
+        "que cursos tem",
+        "lista de cursos",
+        "graduacao"
+      ],
+      "respostas": [
+        "A UNIGRAN oferece cursos em: Direito, Administracao, Pedagogia, Enfermagem, Psicologia, Medicina Veterinaria, Engenharia Civil, Sistemas de Informacao, entre outros."
+      ]
+    },
+    {
+      "tag": "matricula",
+      "padroes": [
+        "como fazer matricula",
+        "processo de matricula",
+        "quero me matricular",
+        "renovar matricula",
+        "prazo de matricula"
+      ],
+      "respostas": [
+        "Para fazer sua matricula na UNIGRAN, acesse portal.unigran.br ou va presencialmente a secretaria com seus documentos."
+      ]
+    },
+    {
+      "tag": "vestibular",
+      "padroes": [
+        "vestibular",
+        "processo seletivo",
+        "como entrar na unigran",
+        "inscricao vestibular"
+      ],
+      "respostas": [
+        "A UNIGRAN realiza processos seletivos ao longo do ano. Voce pode se inscrever pelo site oficial ou pelo ENEM (SISU)."
+      ]
+    },
+    {
+      "tag": "secretaria",
+      "padroes": [
+        "secretaria",
+        "horario secretaria",
+        "atendimento presencial"
+      ],
+      "respostas": [
+        "A secretaria da UNIGRAN funciona de segunda a sexta das 7h30 as 22h e sabados das 8h as 12h."
+      ]
+    },
+    {
+      "tag": "mensalidade",
+      "padroes": [
+        "mensalidade",
+        "valor do curso",
+        "quanto custa",
+        "boleto",
+        "prouni",
+        "fies"
+      ],
+      "respostas": [
+        "Os valores variam por curso. A UNIGRAN aceita PROUNI, FIES e possui bolsas proprias. Consulte o setor financeiro."
+      ]
+    },
+    {
+      "tag": "biblioteca",
+      "padroes": [
+        "biblioteca",
+        "emprestimo de livros",
+        "acervo",
+        "livros"
+      ],
+      "respostas": [
+        "A Biblioteca da UNIGRAN tem acervo fisico e digital, com acesso a bases como CAPES e Pearson."
+      ]
+    },
+    {
+      "tag": "ead",
+      "padroes": [
+        "ead",
+        "ensino a distancia",
+        "curso online",
+        "aula online"
+      ],
+      "respostas": [
+        "A UNIGRAN e referencia em EAD no Centro-Oeste! Acesse ead.unigran.br para mais informacoes."
+      ]
+    },
+    {
+      "tag": "contato",
+      "padroes": [
+        "telefone",
+        "contato",
+        "email",
+        "ouvidoria"
+      ],
+      "respostas": [
+        "Contato: (67) 3411-4141 ou site unigran.br. Endereco: Rua Balbina de Matos, 2121 - Dourados - MS."
+      ]
+    },
+    {
+      "tag": "despedida",
+      "padroes": [
+        "tchau",
+        "ate logo",
+        "obrigado",
+        "valeu",
+        "ate mais"
+      ],
+      "respostas": [
+        "Foi um prazer ajudar! Ate mais!",
+        "Qualquer duvida e so chamar. Bons estudos na UNIGRAN!"
+      ]
+    }
+  ]
+}
